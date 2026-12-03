@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  /* Keeps anchored sections clear of the fixed header */
+  scroll-padding-top: 4.5rem;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  background-color: #FAFBFC;
+  color: #1C222B;
+}
+
+@layer components {
+  .container {
+    @apply max-w-container mx-auto px-5 sm:px-6 lg:px-8;
+  }
+
+  /* Consistent focus ring across interactive elements for keyboard users */
+  .focus-ring {
+    @apply outline-none focus-visible:ring-2 focus-visible:ring-secondary-500 focus-visible:ring-offset-2 focus-visible:ring-offset-surface;
+  }
+
+  .form-field {
+    @apply w-full rounded-xl border border-primary-200 bg-white px-4 py-3 text-sm text-ink placeholder:text-primary-400 shadow-soft transition-colors outline-none focus:border-secondary-500 focus:ring-2 focus:ring-secondary-100;
+  }
+}
+
+/* Scrollbar customizado */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #E6EAF0;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #7E8CA2;
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #DC2626;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
