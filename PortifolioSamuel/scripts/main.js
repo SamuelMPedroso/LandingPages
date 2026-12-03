@@ -6,8 +6,8 @@
  * Módulos:
  * - SmoothScroll: Scroll suave e animado
  * - AnimationObserver: Animações ao entrar na viewport
- * - SkillAnimation: Animação de barras de Skills
  * - Navigation: Funcionalidades da navegação
+ * - DynamicDates: Ano atual e anos de experiência
  */
 
 // ========== CONFIGURAÇÃO GLOBAL ==========
@@ -210,6 +210,31 @@ const Navigation = (() => {
     };
 })();
 
+// ========== MÓDULO: DATAS DINÂMICAS ==========
+/**
+ * Mantém o ano do rodapé e os anos de experiência sempre atualizados
+ */
+const DynamicDates = (() => {
+    const init = () => {
+        const currentYear = new Date().getFullYear();
+
+        document.querySelectorAll('[data-current-year]').forEach(el => {
+            el.textContent = currentYear;
+        });
+
+        document.querySelectorAll('[data-years-since]').forEach(el => {
+            const startYear = Number(el.getAttribute('data-years-since'));
+            if (startYear) {
+                el.textContent = currentYear - startYear;
+            }
+        });
+    };
+
+    return {
+        init
+    };
+})();
+
 // ========== INICIALIZAÇÃO ==========
 /**
  * Função principal que inicializa todos os módulos
@@ -230,6 +255,7 @@ const initModules = () => {
     // Inicializa cada módulo em ordem
     SmoothScroll.init();
     Navigation.init();
+    DynamicDates.init();
     AnimationObserver.init();
 
     console.log('✅ Portfolio Samuel iniciado com sucesso!');

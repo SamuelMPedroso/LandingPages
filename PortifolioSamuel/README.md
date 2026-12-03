@@ -11,9 +11,9 @@ Portfolio pessoal redesenhado com foco em **UX/UI** e **Clean Code**. Um showcas
 - ⚡ Animações elegantes ao entrar em viewport
 - 🌙 Contraste otimizado (acessibilidade WCAG)
 - 🔄 Feedback visual em interações
-- 📊 Seção de Skills com barras de progresso animadas
+- 📊 Seção de Skills com níveis por tecnologia (Básico, Intermediário, Avançado)
 - 🎴 Cards de projetos com efeito hover
-- 📬 Seção de contato expandida com múltiplos canais
+- 📬 Seção de contato com LinkedIn e GitHub
 
 ### Clean Code
 - 📦 Arquitetura modular em JavaScript
@@ -46,7 +46,7 @@ PortifolioSamuel/
 | **HTML** | HTML5 Semântico | - |
 | **CSS** | CSS3 + Grid/Flexbox | - |
 | **JavaScript** | Vanilla JS (ES6+) | - |
-| **Framework UI** | Bootstrap | 4.5.2 |
+| **Framework UI** | Bootstrap (sem jQuery) | 5.3.3 |
 | **Ícones** | Font Awesome | 6.0.0 |
 
 ## 🚀 Funcionalidades Principais
@@ -70,7 +70,7 @@ PortifolioSamuel/
 
 ### 4. **Skills & Tecnologias**
 - Organizado por categoria (Backend, Frontend, Ferramentas)
-- Barras de progresso animadas
+- Selo de nível em cada tecnologia
 - Anima ao entrar na viewport
 - Grid responsivo
 
@@ -81,9 +81,9 @@ PortifolioSamuel/
 - Links diretos para GitHub
 
 ### 6. **Seção de Contato**
-- Múltiplos canais (LinkedIn, GitHub, WhatsApp, Email)
-- Links com ícones Font Awesome
-- Grid de redes sociais
+- Links para LinkedIn e GitHub
+- Ícones Font Awesome
+- Cartões centralizados
 - Design intuitivo
 
 ## 💻 Como Usar
@@ -137,17 +137,15 @@ cd PortifolioSamuel
 
 ## 📊 Performance
 
-- ⚡ **Lazy Loading:** Imagens carregam sob demanda
+- ⚡ **Lazy Loading:** Imagens abaixo da dobra usam `loading="lazy"`
 - 🎯 **Intersection Observer:** Animações acionadas apenas quando visíveis
 - 📦 **CSS Organizado:** Sem código duplicado
-- 🗜️ **Minificação:** Pronto para produção
 - 📱 **Mobile-First:** Otimizado para dispositivos móveis
 
 ## ♿ Acessibilidade
 
 - ✅ Contraste de cores WCAG AA
 - ✅ Navegação por teclado
-- ✅ Labels em formulários
 - ✅ Atributos ARIA quando necessário
 - ✅ Semântica HTML5
 
@@ -171,7 +169,6 @@ Testado em breakpoints:
 - ✅ Meta keywords
 - ✅ Heading hierarchy
 - ✅ Alt text em imagens
-- ✅ Open Graph pronto
 
 ## 🐛 Debugging
 
@@ -201,8 +198,6 @@ Este é um projeto pessoal, mas sugestões são bem-vindas!
 
 - 🔗 [LinkedIn](https://www.linkedin.com/in/samuel-maria-pedroso-3a5bb6192/)
 - 🐙 [GitHub](https://github.com/SamuelMPedroso)
-- 📧 Email: seu.email@example.com
-- 📱 WhatsApp: [Link](https://wa.me/5531999999999)
 
 ## 📄 Licença
 
@@ -212,5 +207,5 @@ Este projeto é de uso pessoal. Sinta-se livre para usar como inspiração!
 
 **Desenvolvido com ❤️ e muito café ☕**
 
-*Última atualização: 2024*
+*Última atualização: 2026*
 

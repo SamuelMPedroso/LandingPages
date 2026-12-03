@@ -7,7 +7,7 @@
     <meta name="keywords" content="portfolio, desenvolvedor, fullstack, c#, javascript, sql">
     <title>Samuel M. Pedroso | Desenvolvedor FullStack</title>
     
-    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <link rel="stylesheet" href="styles/main.css">
 </head>
@@ -22,13 +22,13 @@
                     <strong>Samuel</strong><span class="accent">.dev</span>
                 </a>
                 
-                <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" 
-                        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" 
+                        aria-controls="navbarNav" aria-expanded="false" aria-label="Abrir menu de navegação">
                     <span class="navbar-toggler-icon"></span>
                 </button>
 
                 <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
-                    <ul class="navbar-nav ml-auto">
+                    <ul class="navbar-nav ms-auto">
                         <li class="nav-item">
                             <a class="nav-link smooth-scroll" href="#home">Home</a>
                         </li>
@@ -89,13 +89,13 @@
 
             <div class="row">
                 <div class="col-md-6">
-                    <img src="./Imagens/Eu.png" alt="Samuel M. Pedroso" class="about-image img-fluid rounded">
+                    <img src="./Imagens/Eu.png" alt="Samuel M. Pedroso" class="about-image img-fluid rounded" loading="lazy">
                 </div>
                 
                 <div class="col-md-6">
                     <div class="about-content">
                         <p class="about-highlight">
-                            Desenvolvedor com <strong>6+ anos de experiência</strong> em desenvolvimento de software
+                            Desenvolvedor com <strong><span data-years-since="2018">8</span>+ anos de experiência</strong> em desenvolvimento de software
                         </p>
                         
                         <p class="about-text">
@@ -223,7 +223,7 @@
                 <!-- Project Card 1 -->
                 <div class="project-card" data-animate="slide-up">
                     <div class="project-image">
-                        <img src="./Imagens/netflix.png" alt="Clone Netflix">
+                        <img src="./Imagens/netflix.png" alt="Clone Netflix" loading="lazy">
                         <div class="project-overlay">
                             <a href="https://github.com/SamuelMPedroso/CloneNetflix" 
                                target="_blank" rel="noopener noreferrer" class="project-link">
@@ -248,7 +248,7 @@
                 <!-- Project Card 2 -->
                 <div class="project-card" data-animate="slide-up">
                     <div class="project-image">
-                        <img src="./Imagens/despesas.png" alt="Calculadora C#">
+                        <img src="./Imagens/despesas.png" alt="Calculadora C#" loading="lazy">
                         <div class="project-overlay">
                             <a href="https://github.com/SamuelMPedroso/CalculadoraCSharp" 
                                target="_blank" rel="noopener noreferrer" class="project-link">
@@ -273,7 +273,7 @@
                 <!-- Project Card 3 -->
                 <div class="project-card" data-animate="slide-up">
                     <div class="project-image">
-                        <img src="./Imagens/clima.png" alt="Site Meteorologia">
+                        <img src="./Imagens/clima.png" alt="Site Meteorologia" loading="lazy">
                         <div class="project-overlay">
                             <a href="https://github.com/SamuelMPedroso/MetosSite" 
                                target="_blank" rel="noopener noreferrer" class="project-link">
@@ -319,17 +319,6 @@
                     <span class="contact-card-icon"><i class="fab fa-github"></i></span>
                     <span class="contact-card-label">GitHub</span>
                 </a>
-
-                <a href="https://wa.me/5531999999999"
-                   target="_blank" rel="noopener noreferrer" class="contact-card" data-animate="fade-in">
-                    <span class="contact-card-icon"><i class="fab fa-whatsapp"></i></span>
-                    <span class="contact-card-label">WhatsApp</span>
-                </a>
-
-                <a href="mailto:seu.email@example.com" class="contact-card" data-animate="fade-in">
-                    <span class="contact-card-icon"><i class="fas fa-envelope"></i></span>
-                    <span class="contact-card-label">E-mail</span>
-                </a>
             </div>
         </div>
     </section>
@@ -339,16 +328,14 @@
     <footer class="footer">
         <div class="container-lg">
             <div class="footer-content">
-                <p>&copy; 2024 Samuel M. Pedroso. Todos os direitos reservados.</p>
+                <p>&copy; <span data-current-year>2026</span> Samuel M. Pedroso. Todos os direitos reservados.</p>
                 <p>Desenvolvido com <i class="fas fa-heart"></i> e muito café ☕</p>
             </div>
         </div>
     </footer>
 
     <!-- ========== SCRIPTS ========== -->
-    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.4/dist/umd/popper.min.js"></script>
-    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
     <script src="scripts/main.js"></script>
 </body>
 </html>
