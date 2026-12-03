@@ -171,56 +171,6 @@ const AnimationObserver = (() => {
     };
 })();
 
-// ========== MÓDULO: ANIMAÇÃO DE SKILLS ==========
-/**
- * Responsável por animar barras de progresso de skills
- */
-const SkillAnimation = (() => {
-    const selectors = {
-        skillBars: '.skill-progress'
-    };
-
-    const animatedBars = new Set();
-
-    /**
-     * Inicializa Intersection Observer para skill bars
-     */
-    const init = () => {
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting && !animatedBars.has(entry.target)) {
-                    animateProgressBar(entry.target);
-                    animatedBars.add(entry.target);
-                }
-            });
-        }, CONFIG.observerOptions);
-
-        document.querySelectorAll(selectors.skillBars).forEach(bar => {
-            observer.observe(bar);
-        });
-    };
-
-    /**
-     * Anima uma barra de progresso até seu valor final
-     * @param {HTMLElement} bar - Elemento da barra de progresso
-     */
-    const animateProgressBar = (bar) => {
-        const finalWidth = bar.style.width;
-        bar.style.width = '0';
-        bar.offsetHeight; // Trigger reflow
-
-        // Anima até o valor final
-        setTimeout(() => {
-            bar.style.transition = `width ${CONFIG.animationDuration}ms ease-out`;
-            bar.style.width = finalWidth;
-        }, 100);
-    };
-
-    return {
-        init
-    };
-})();
-
 // ========== MÓDULO: NAVEGAÇÃO ==========
 /**
  * Responsável por funcionalidades da navegação
@@ -280,7 +230,6 @@ const initModules = () => {
     // Inicializa cada módulo em ordem
     SmoothScroll.init();
     Navigation.init();
-    SkillAnimation.init();
     AnimationObserver.init();
 
     console.log('✅ Portfolio Samuel iniciado com sucesso!');
